@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Stock Analyst</title>
+  <meta name="description" content="Personal stock research: six core parameters, fair value, health, moat, dividends, watchlist and portfolio.">
+  <!-- app.js switches these to the panel colour on screens that open with the green panel -->
+  <meta name="theme-color" content="#0a1310" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f3f6f4" media="(prefers-color-scheme: light)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <!-- "black": iOS draws a solid black status bar (blends with the Dynamic Island) and starts
+       the app below it, so the clock stays readable in light and dark mode. -->
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Analyst">
+  <link rel="apple-touch-icon" href="static/icon-180.png">
+  <link rel="icon" type="image/png" href="static/icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="static/styles.css?v=202701021324">
+</head>
+<body>
+  <main id="app"><div class="spinner"></div></main>
+
+  <nav class="tabbar" id="tabbar" aria-label="Main">
+    <a href="#/" data-tab="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4.2 20 11v7.3a1.7 1.7 0 0 1-1.7 1.7H5.7A1.7 1.7 0 0 1 4 18.3z"/><path d="M9.7 20v-5.5h4.6V20"/></svg>
+      Dashboard</a>
+    <a href="#/watchlist" data-tab="watchlist">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>
+      Watchlist</a>
+    <a href="#/pass" data-tab="pass">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke-width="2.6" stroke-dasharray="7.2 2.225" transform="rotate(-82.9 12 12)"/><path d="m8.3 12.3 2.5 2.5 4.9-5.3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="badge hidden" id="passbadge"></span></span>
+      Pass</a>
+    <a href="#/news" data-tab="news">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.5 8.5h2.3A1.7 1.7 0 0 1 20.5 10.2v7.3a2.5 2.5 0 0 1-2.5 2.5H6a2.5 2.5 0 0 1-2.5-2.5V5.7A1.7 1.7 0 0 1 5.2 4h9.6a1.7 1.7 0 0 1 1.7 1.7v11.8a2.5 2.5 0 0 0 1.5 2.3"/><path d="M7 8h6M7 12h6M7 16h3.500"/></svg>
+      News</a>
+  </nav>
+
+  <script>window.SA_STATIC = {"repo": "ungkokpheng123-lgtm/sp-analysis", "branch": "main", "update_times_utc": ["02:00", "14:00"]};</script>
+  <script src="static/charts.js?v=202701021324"></script>
+  <script src="static/github.js?v=202701021324"></script>
+  <script src="static/passlog.js?v=202701021324"></script>
+  <script src="static/app.js?v=202701021324"></script>
+</body>
+</html>
